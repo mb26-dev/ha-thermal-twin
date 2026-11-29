@@ -11,11 +11,21 @@
 
 <p align="center">
   <a href="https://github.com/hacs/integration"><img src="https://img.shields.io/badge/HACS-Custom-41BDF5?logo=homeassistantcommunitystore&logoColor=white" alt="HACS"></a>
-  <a href="https://github.com/mb26-dev/ha-thermal-twin/releases"><img src=".github/badge-release.svg" alt="Release v0.1.1"></a>
+  <a href="https://github.com/mb26-dev/ha-thermal-twin/releases"><img src=".github/badge-release.svg" alt="Release v0.2.0"></a>
   <img src="https://img.shields.io/badge/Home%20Assistant-2026.3%2B-18BCF2?logo=homeassistant&logoColor=white" alt="Home Assistant">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License MIT"></a>
   <a href="https://ko-fi.com/mb26dev"><img src="https://img.shields.io/badge/Ko--fi-support-FF5E5B?logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
 </p>
+
+---
+
+## 📸 Screenshots
+
+<p align="center">
+  <img src="images/card.png" alt="ThermalTwin card on a phone: bedroom with 12-hour forecast, AC plan and dry-mode advice" width="390">
+</p>
+
+<p align="center"><sub>The bundled card on a phone (390 px) – a real bedroom in southern Thailand, late morning: 34.8 °C outside, 71 % humidity inside, AC start planned for bedtime.</sub></p>
 
 ---
 
@@ -175,6 +185,7 @@ Pick **ThermalTwin** if you have **one air conditioner per room**, cooling only 
 
 - 🌴 **The AC must be known to the twin.** If an AC cools the room but Home Assistant does not see it, the room does not follow the outdoor temperature and the fit stays weak. Add it as heating/cooling entity – an IR blaster like a Broadlink RM4 Mini is enough.
 - 📉 Watch **Model quality**: a low value means the room barely follows the outdoor temperature – treat predictions as rough.
+- 🧱 **Heavy walls, long time constants.** A massive room that the AC pulls down every night warms up fast in the morning (the walls give back their heat) and slowly in the afternoon. A single-zone model reads that as high internal gains, so **Settles at** can show a value far above anything the room really reaches – it is the steady state for the current outdoor temperature held forever. The same bias makes forecasts and AC start times lean on the warm, early side for such rooms.
 - One air temperature per room; very large open-plan spaces are approximated.
 
 ## 🙏 Support
