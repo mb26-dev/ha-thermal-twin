@@ -7,7 +7,7 @@
  * Options: title, rooms (list of ThermalTwin status sensors to show, in order),
  *          glow (default true), hours (forecast hours, 3-12, default 12).
  */
-const TT_VERSION = "0.2.0b2";
+const TT_VERSION = "0.2.0";
 
 const STATUS = {
   learning: { c: "#FF9800", t: "LEARNING", i: "mdi:school-outline" },
