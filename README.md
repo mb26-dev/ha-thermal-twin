@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/hacs/integration"><img src="https://img.shields.io/badge/HACS-Custom-41BDF5?logo=homeassistantcommunitystore&logoColor=white" alt="HACS"></a>
+  <a href="https://github.com/hacs/integration"><img src="https://img.shields.io/badge/HACS-Default-41BDF5?logo=homeassistantcommunitystore&logoColor=white" alt="HACS"></a>
   <a href="https://github.com/mb26-dev/ha-thermal-twin/releases"><img src=".github/badge-release.svg" alt="Release v0.2.0"></a>
   <img src="https://img.shields.io/badge/Home%20Assistant-2026.3%2B-18BCF2?logo=homeassistant&logoColor=white" alt="Home Assistant">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License MIT"></a>
@@ -102,10 +102,21 @@ dT/dt = k·(T_out − T_in) + g·Sun + c + AC
 ## 📦 Installation
 
 ### HACS (recommended)
-1. HACS → ⋮ → **Custom repositories** → add `https://github.com/mb26-dev/ha-thermal-twin` as **Integration**
-2. Install **ThermalTwin** and restart Home Assistant
+ThermalTwin is part of the default HACS catalog:
+
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=mb26-dev&repository=ha-thermal-twin&category=integration)
+
+1. Open **HACS**, search for **ThermalTwin** and download it – or use the button above
+2. Restart Home Assistant
 3. **Settings → Devices & services → Add integration → ThermalTwin** – add one entry per room
 4. Add the card: `type: custom:thermal-twin-card`
+
+<details>
+<summary>Not showing up in the search? Add it as a custom repository</summary>
+
+HACS → ⋮ → **Custom repositories** → add `https://github.com/mb26-dev/ha-thermal-twin` as **Integration**, then continue with step 2.
+
+</details>
 
 ### Manual
 Copy `custom_components/thermal_twin` into your `config/custom_components` folder and restart.
