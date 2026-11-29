@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/logo.png" alt="ThermalTwin" width="220">
+  <img src="https://raw.githubusercontent.com/mb26-dev/ha-thermal-twin/main/images/logo.png" alt="ThermalTwin" width="220">
 </p>
 
 <h1 align="center">🌡️ ThermalTwin</h1>
@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/hacs/integration"><img src="https://img.shields.io/badge/HACS-Default-41BDF5?logo=homeassistantcommunitystore&logoColor=white" alt="HACS"></a>
-  <a href="https://github.com/mb26-dev/ha-thermal-twin/releases"><img src=".github/badge-release.svg" alt="Release v0.2.0"></a>
+  <a href="https://github.com/mb26-dev/ha-thermal-twin/releases"><img src="https://raw.githubusercontent.com/mb26-dev/ha-thermal-twin/main/.github/badge-release.svg" alt="Release v0.2.0"></a>
   <img src="https://img.shields.io/badge/Home%20Assistant-2026.3%2B-18BCF2?logo=homeassistant&logoColor=white" alt="Home Assistant">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License MIT"></a>
   <a href="https://ko-fi.com/mb26dev"><img src="https://img.shields.io/badge/Ko--fi-support-FF5E5B?logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
@@ -21,11 +21,11 @@
 
 ## 📸 Screenshots
 
-<p align="center">
-  <img src="images/card.png" alt="ThermalTwin card on a phone: bedroom with 12-hour forecast, AC plan and dry-mode advice" width="390">
-</p>
+The bundled card on a phone (390 px) – a real home in southern Thailand, late morning: 34.8 °C outside.
 
-<p align="center"><sub>The bundled card on a phone (390 px) – a real bedroom in southern Thailand, late morning: 34.8 °C outside, 71 % humidity inside, AC start planned for bedtime.</sub></p>
+| 🛏️ Bedroom – AC planner, dry-mode advice | 🛋️ Living room – no AC, too warm | 🛌 Guest room – sun position in the model |
+|:---:|:---:|:---:|
+| <img src="https://raw.githubusercontent.com/mb26-dev/ha-thermal-twin/main/images/card-bedroom.png" alt="ThermalTwin card, bedroom tab: 12-hour forecast with and without AC, AC start for 21:30, dry-mode advice" width="260"> | <img src="https://raw.githubusercontent.com/mb26-dev/ha-thermal-twin/main/images/card-living-room.png" alt="ThermalTwin card, living room tab: too warm, forecast without AC, time until 28 °C" width="260"> | <img src="https://raw.githubusercontent.com/mb26-dev/ha-thermal-twin/main/images/card-guest-room.png" alt="ThermalTwin card, guest room tab: afternoon peak from the sun, thermal inertia" width="260"> |
 
 ---
 
